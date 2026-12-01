@@ -1,0 +1,15 @@
+Overview
+Hotel Booking System is a full-stack web application designed to streamline the process of reserving hotel rooms. This project represents the front office of a hotel reservation management system, offering users an intuitive and user-friendly interface to search, filter, and book available rooms.
+
+This app is built using Next.js for the front-end and Supabase for the database. It integrates several key libraries such as bcrypt for password security, Auth.js for authentication, and Zod for form validation. The system is designed to provide a smooth booking experience with features such as date filtering, sorting by guests and price, and user profile management.
+
+Features
+Homepage with Offers: A dynamic homepage showcasing available offers, hotel description, and a React Leaflet map displaying the hotel location.
+Booking Form: Users can select a date range, and the system will display available rooms for that period.
+Room Sorting: Sorting functionality based on the number of guests and price.
+Detailed Room Pages: Each room has a dedicated page with a detailed description, booking form, and disabled dates for already reserved periods.
+Authentication: The system supports both credential-based login and OAuth with Google and Facebook providers via Auth.js.
+Checkout Process: Users are forwarded to a checkout page after selecting a room. If not authenticated, they are redirected to the login/signup page.
+Profile Management: Users can update their profile, check their reservation history, cancel unconfirmed reservations, and delete past ones.
+Unconfirmed Reservations: All bookings are marked as unconfirmed and can be confirmed upon arrival.
+Compound Components: Reusable and flexible components are implemented for forms, modals, and inputs to ensure better code organization and scalability.
